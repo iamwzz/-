@@ -1624,6 +1624,6 @@
 
     <div id="ep-overlay"></div>
     <div id="ep-label"></div>
-
+    <script type="module" scr="/index.tsx"></script>nv
   </body>
 </html>
